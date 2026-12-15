@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><item><title>LiquidGlassTranslator 0.1.3</title><description sparkle:format="plain-text">LiquidGlassTranslator 0.1.3 (Build 23) — Stable
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><item><title>LiquidGlassTranslator 0.1.4-beta.1</title><description sparkle:format="plain-text">Fixed ChatGPT model refresh so the picker can show newer models available to the signed-in account. Translation now follows each model’s advertised reasoning options when possible and uses the service default when they are unavailable. Existing account and update settings are unchanged.
+
+修复 ChatGPT 模型刷新，模型选择器可显示当前账号可用的新模型。翻译优先使用模型明确支持的低推理档位；没有可用档位时，由服务端选择默认值。账号和更新设置保持不变。</description><sparkle:version>24</sparkle:version><sparkle:shortVersionString>0.1.4-beta.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:channel>beta</sparkle:channel><enclosure url="https://github.com/Ssiswent/LiquidGlassTranslator-Releases/releases/download/v0.1.4-beta.1/LiquidGlassTranslator-0.1.4-beta.1-macOS-arm64.zip" sparkle:edSignature="f5dM07dWIS+OxxXU3Er+QDBRofnFjZEOL8HLGgxfRxbLChv3DFYZBL13AvP/RiH1J3LWDK/MSoLl3kmvbFHDDg==" length="6872020" type="application/octet-stream"></enclosure></item><item><title>LiquidGlassTranslator 0.1.3</title><description sparkle:format="plain-text">LiquidGlassTranslator 0.1.3 (Build 23) — Stable
 
 What's improved
 - Expanded text capture across compatible macOS apps. LGT uses Accessibility first and, when it cannot read selected text, attempts a bounded clipboard-based fallback. Validated captured text starts translation without an additional click.
@@ -57,6 +59,6 @@ Provider API Key 与 ChatGPT OAuth 凭据现改用本地加密 Vault。升级后
 为获准的 Stable 与 Beta 构建启用手动 Sparkle 更新检查。</description><sparkle:version>14</sparkle:version><sparkle:shortVersionString>0.1.3-beta.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:channel>beta</sparkle:channel><enclosure url="https://github.com/Ssiswent/LiquidGlassTranslator-Releases/releases/download/v0.1.3-beta.1/LiquidGlassTranslator-0.1.3-beta.1-macOS-arm64.zip" sparkle:edSignature="jSn7ArcfHFyqRQbwBAddcqAYNWYGx4Fn8TM7p9iTKKy6xkeqaex32SCShgHXxYd9BxuEGBfCKmv80AK/iPSfAA==" length="6855867" type="application/octet-stream"></enclosure></item><item><title>LiquidGlassTranslator 0.1.2</title><description sparkle:format="plain-text">Enables manual Sparkle checks for the approved Stable and Beta builds.
 
 为获准的 Stable 与 Beta 构建启用手动 Sparkle 更新检查。</description><sparkle:version>13</sparkle:version><sparkle:shortVersionString>0.1.2</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/Ssiswent/LiquidGlassTranslator-Releases/releases/download/v0.1.2/LiquidGlassTranslator-0.1.2-macOS-arm64.zip" sparkle:edSignature="3OaNJWypgJeF0A4KI/Dzpu1eJ/8l7gQlAn5he3TUSafM0o66ThwwP0XUVtZb2tX6T3dv5BjqScq7fxlX6H+hBg==" length="6855873" type="application/octet-stream"></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: bz/8SjoT6chb+O0kKimAyIeCAC7sjqwounPlK4w+80Q7WLEba5iQQPqhEcjBTcy1+mjTH4gBGiZh/mWQG9IIAg==
-length: 13254
+edSignature: S+28wQZacJBwQyADWXye4s4/QnS04IsRsJC6/hlfndp2R01D/1kAiJL3vdOClqBE5kx6Nvttyw6daTYY6gIMDA==
+length: 14437
 -->
