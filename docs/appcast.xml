@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><item><title>LiquidGlassTranslator 0.1.4-beta.4</title><description sparkle:format="plain-text">## ChatGPT connection
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><item><title>LiquidGlassTranslator 0.1.4-beta.5</title><description sparkle:format="plain-text">## Translator
+
+- The loading skeleton fits narrower translation windows and resumes when a window is reopened while a translation is still in progress.
+- With Official ChatGPT, dictionary entries for an explicitly selected non-English source can show meanings and examples before the response ends once the result confirms no pronunciation row is needed. English dictionary entries keep their usual pronunciation and reveal order.
+- The model picker keeps a single highlight and shows the current provider while its models load.
+
+## Official ChatGPT
+
+- The compact Manage panel makes the active account easier to identify. After sign-in is confirmed, Settings can return directly to this panel.
+- Read-only model refresh and sign-in checks can retry temporary network failures, up to three attempts total. Translation requests and one-time sign-in codes are not replayed.
+- A completed model refresh takes effect before a new translation is sent. Authorization or plan limits are reported when known, even if the error response is interrupted.
+
+## 翻译窗口
+
+- 加载骨架能适应更窄的窗口。翻译尚未结束时重新打开窗口，骨架动画会恢复。
+- 使用 Official ChatGPT 时，如果已明确选择非英语源语言、且结果确认不需要音标，词典可在响应结束前显示释义和例句。英语词典的音标与逐步揭示顺序不变。
+- 模型选择器只保留一处高亮，加载模型时仍显示当前提供方。
+
+## Official ChatGPT 连接
+
+- 精简的「Manage」面板让当前账号更清楚。应用确认登录后，可从设置直接回到该面板。
+- 模型刷新和登录校验中的只读请求遇到临时网络故障时可自动重试，最多尝试三次。不会重发翻译请求或一次性登录授权码。
+- 模型列表刷新完成后，新的翻译请求按最新列表核对模型。即使错误响应中途断开，已知的授权或套餐限制也会如实提示。</description><sparkle:version>28</sparkle:version><sparkle:shortVersionString>0.1.4-beta.5</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:channel>beta</sparkle:channel><enclosure url="https://github.com/Ssiswent/LiquidGlassTranslator-Releases/releases/download/v0.1.4-beta.5/LiquidGlassTranslator-0.1.4-beta.5-macOS-arm64.zip" sparkle:edSignature="eeXcrfnFZcNcuPMEdNbGEnL8ysCmWEoyjZ1h9nLyhQ7JZBhlkEQAj4iaAag9u46+GIX0BPx9+HffVnS+glJ1Cw==" length="7268315" type="application/octet-stream"></enclosure></item><item><title>LiquidGlassTranslator 0.1.4-beta.4</title><description sparkle:format="plain-text">## ChatGPT connection
 
 - Adds an optional Official ChatGPT connection for eligible accounts. Choose Use Official in Settings, restart the app, then sign in and grant plan access. The app does not switch existing connections or credentials automatically.
 - The native account panel lets you choose a saved account or add another. The app loads the models available to the authorized account, and you can refresh them manually.
@@ -73,6 +95,6 @@ Provider API Key 与 ChatGPT OAuth 凭据现改用本地加密 Vault。升级后
 为获准的 Stable 与 Beta 构建启用手动 Sparkle 更新检查。</description><sparkle:version>14</sparkle:version><sparkle:shortVersionString>0.1.3-beta.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:channel>beta</sparkle:channel><enclosure url="https://github.com/Ssiswent/LiquidGlassTranslator-Releases/releases/download/v0.1.3-beta.1/LiquidGlassTranslator-0.1.3-beta.1-macOS-arm64.zip" sparkle:edSignature="jSn7ArcfHFyqRQbwBAddcqAYNWYGx4Fn8TM7p9iTKKy6xkeqaex32SCShgHXxYd9BxuEGBfCKmv80AK/iPSfAA==" length="6855867" type="application/octet-stream"></enclosure></item><item><title>LiquidGlassTranslator 0.1.2</title><description sparkle:format="plain-text">Enables manual Sparkle checks for the approved Stable and Beta builds.
 
 为获准的 Stable 与 Beta 构建启用手动 Sparkle 更新检查。</description><sparkle:version>13</sparkle:version><sparkle:shortVersionString>0.1.2</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/Ssiswent/LiquidGlassTranslator-Releases/releases/download/v0.1.2/LiquidGlassTranslator-0.1.2-macOS-arm64.zip" sparkle:edSignature="3OaNJWypgJeF0A4KI/Dzpu1eJ/8l7gQlAn5he3TUSafM0o66ThwwP0XUVtZb2tX6T3dv5BjqScq7fxlX6H+hBg==" length="6855873" type="application/octet-stream"></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: KVXCLSBwjJvN3etX6NvwVUIk7lGNm2A+By24katzVduhSITmpHHql5VeUEzBz6hBJG52HkbzkXioQ0+8xb2gCQ==
-length: 17707
+edSignature: qPsBFT/JvbmxQSjXCybiIA6vI72bdTrVWgNjXHLxZxbaDoFQ4BbYIwvXe6EOB1SFFdh/DZ7TCR0D9ZlDPohvDg==
+length: 20307
 -->
