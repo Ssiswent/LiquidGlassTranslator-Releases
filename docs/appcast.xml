@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><item><title>LiquidGlassTranslator 0.1.4-beta.6</title><description sparkle:format="plain-text">## Translator
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><item><title>LiquidGlassTranslator 0.1.4-beta.7</title><description sparkle:format="plain-text">## Translator
+
+- The model picker’s highlight now follows the picker’s own light or dark appearance.
+
+## Settings and setup
+
+- Prevented stale model choices from selecting the wrong model when a refreshed catalog changes order.
+- Settings selectors expose their current value to VoiceOver. Shortcut recording can start from the keyboard without changing the mouse interaction.
+- The accessibility permission guide now respects Reduce Motion when moving or settling into place.
+
+## 翻译窗口
+
+- 模型选择器的高亮现在跟随弹窗自身的浅色或深色外观。
+
+## 设置与初次使用
+
+- 模型列表刷新并重新排序时，旧菜单项不再误选其他模型。
+- 设置选择器现在可通过旁白读出当前选项。快捷键录制支持键盘启动，鼠标操作不变。
+- 辅助功能权限引导在移动和归位时会遵循系统的「减少动态效果」设置。</description><sparkle:version>30</sparkle:version><sparkle:shortVersionString>0.1.4-beta.7</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:channel>beta</sparkle:channel><enclosure url="https://github.com/Ssiswent/LiquidGlassTranslator-Releases/releases/download/v0.1.4-beta.7/LiquidGlassTranslator-0.1.4-beta.7-macOS-arm64.zip" sparkle:edSignature="sacUPaAWQpERy/lyzSg2UevtZ/D2T7JG/gTc6We+B+7cyjH650O4bx0EFyAiD2SsIWfuqFyVOP2GnvL5WBTjBA==" length="7271428" type="application/octet-stream"></enclosure></item><item><title>LiquidGlassTranslator 0.1.4-beta.6</title><description sparkle:format="plain-text">## Translator
 
 - Fixed dictionary loading placeholders overlapping the next part-of-speech section.
 
@@ -101,6 +119,6 @@ Provider API Key 与 ChatGPT OAuth 凭据现改用本地加密 Vault。升级后
 为获准的 Stable 与 Beta 构建启用手动 Sparkle 更新检查。</description><sparkle:version>14</sparkle:version><sparkle:shortVersionString>0.1.3-beta.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:channel>beta</sparkle:channel><enclosure url="https://github.com/Ssiswent/LiquidGlassTranslator-Releases/releases/download/v0.1.3-beta.1/LiquidGlassTranslator-0.1.3-beta.1-macOS-arm64.zip" sparkle:edSignature="jSn7ArcfHFyqRQbwBAddcqAYNWYGx4Fn8TM7p9iTKKy6xkeqaex32SCShgHXxYd9BxuEGBfCKmv80AK/iPSfAA==" length="6855867" type="application/octet-stream"></enclosure></item><item><title>LiquidGlassTranslator 0.1.2</title><description sparkle:format="plain-text">Enables manual Sparkle checks for the approved Stable and Beta builds.
 
 为获准的 Stable 与 Beta 构建启用手动 Sparkle 更新检查。</description><sparkle:version>13</sparkle:version><sparkle:shortVersionString>0.1.2</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/Ssiswent/LiquidGlassTranslator-Releases/releases/download/v0.1.2/LiquidGlassTranslator-0.1.2-macOS-arm64.zip" sparkle:edSignature="3OaNJWypgJeF0A4KI/Dzpu1eJ/8l7gQlAn5he3TUSafM0o66ThwwP0XUVtZb2tX6T3dv5BjqScq7fxlX6H+hBg==" length="6855873" type="application/octet-stream"></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: NYJowYQxvBgd14hbjnCnsVKVEBz2dUFZQ+3DrxbtNu8qDfSRDIkil2q35P0CqHXVhvelSajtqhjz+x2T68lCBA==
-length: 21160
+edSignature: hBXwYKD6GJnFYudZy+1NAg3re0lpBtc2ksUSEQH+Foq4BxuU++TvLQblh7UNnjYky/quJCXwDoxjn5C5iylmDA==
+length: 22718
 -->
